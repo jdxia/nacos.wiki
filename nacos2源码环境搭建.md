@@ -47,7 +47,8 @@ mvn clean compile -Dmaven.test.skip=true -DskipTests=true -Dmaven.javadoc.skip=t
 ```
 
 找到console项目中的Nacos启动类
-<img width="2466" height="1278" alt="image" src="https://github.com/user-attachments/assets/5e6668e3-b6ab-4b0e-b549-eec22ef87d35" />
+<img width="958" height="468" alt="image" src="https://github.com/user-attachments/assets/af39120e-04b2-4f09-9b79-d4b227983644" />
+
 
 启动类配置VM options添加参数，设置成单机启动：
 ```
