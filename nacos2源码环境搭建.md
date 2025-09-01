@@ -5,6 +5,18 @@ pom.xml 里面关闭checkstyle
 <artifactId>maven-checkstyle-plugin</artifactId>
 ```
 
+p3c 也关闭
+```
+<groupId>org.apache.maven.plugins</groupId>
+<artifactId>maven-pmd-plugin</artifactId>
+```
+
+Apache许可证检查
+```
+<groupId>org.apache.rat</groupId>
+<artifactId>apache-rat-plugin</artifactId>
+```
+
 # 参数
 ```
 // Main class, 启动类是这个
