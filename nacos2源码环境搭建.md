@@ -1,3 +1,10 @@
+修改
+pom.xml 里面关闭checkstyle
+```
+<groupId>org.apache.maven.plugins</groupId>
+<artifactId>maven-checkstyle-plugin</artifactId>
+```
+
 # 参数
 ```
 // Main class, 启动类是这个
