@@ -108,3 +108,9 @@ mvn clean compile -Dmaven.test.skip=true -DskipTests=true -Dmaven.javadoc.skip=t
 -Dnacos.standalone=true
 ```
 请求 http://127.0.0.1:8848/nacos  账密都是nacos,查看控制台。
+
+# 调试代码
+com.alibaba.nacos.client.ConfigAppClient
+com.alibaba.nacos.client.ServiceAppClient
+
+
