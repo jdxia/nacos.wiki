@@ -112,8 +112,10 @@ mvn clean compile -Dmaven.test.skip=true -DskipTests=true -Dmaven.javadoc.skip=t
 # 调试代码
 
 ```
+# 配置的
 com.alibaba.nacos.client.ConfigAppClient
 
+# 服务订阅的
 com.alibaba.nacos.client.ServiceAppClient
 ```
 
